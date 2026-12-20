@@ -21,9 +21,23 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print(self.status)
+
+    def __del__(self):
+        print("Object is being destroyed")
+
+
+# Create an instance of the Demo class
+obj = Demo()
+
+# Delete the object
+del obj
 
 ## 🧪 Output
-
+Alive
+Object is being destroyed
 ## Result
-
+The program shows how constructors and destructors work in Python. When Demo() is called, __init__ runs and prints Alive. When del obj removes the last reference to the object, Python's garbage collector calls __del__, which prints the destruction message.
